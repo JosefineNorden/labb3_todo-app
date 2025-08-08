@@ -1,0 +1,118 @@
+/* BASLAYOUT */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #2f2c2e; /*bakgrund */
+  margin: 0;
+  padding: 0;
+  display: flex; 
+  justify-content: center;
+  min-height: 100vh; 
+}
+
+.app {
+  background: rgb(91, 4, 80); /* Kortets bakgrund */
+  padding: 2rem;
+  margin-top: 2rem;
+  border-radius: 15px; /* Rundade hörn */
+  box-shadow: 0 4px 15px rgba(0,0,0,0.9); 
+  width: 90%;
+  max-width: 500px;
+}
+
+/*  TITEL MED ANIMATION  */
+.title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #333; 
+  animation: floatTitle 3s ease-in-out infinite; 
+  font-family: 'Playwrite AU QLD', sans-serif;  
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.9); 
+  font-weight: 700; 
+  color: #ffffff; 
+  text-transform: uppercase; 
+  letter-spacing: 2px; 
+  line-height: 1.2; 
+  margin-top: 0; 
+  margin-bottom: 1.5rem; 
+  padding: 0.5rem; 
+  background: linear-gradient(45deg, rgb(91, 4, 80), #171717); 
+  border-radius: 10px;
+}
+
+@keyframes floatTitle {
+  0%, 100% {
+    transform: translateY(0px);
+    -webkit-transform: translateY(0px);
+    -moz-transform: translateY(0px);
+    -ms-transform: translateY(0px);
+    -o-transform: translateY(0px);
+}
+  50% {
+    transform: translateY(-8px);
+    -webkit-transform: translateY(-8px);
+    -moz-transform: translateY(-8px);
+    -ms-transform: translateY(-8px);
+    -o-transform: translateY(-8px);
+}
+}
+
+/* INPUT OCH KNAPP */
+.row {
+  display: flex;
+  gap: 0.5rem; 
+  margin-bottom: 1rem;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+button {
+  background-color: #171717; /* Mörk knapp */
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease; 
+}
+
+button:hover {
+  background-color: rgb(91, 4, 80); 
+}
+
+/* LISTOR */
+.list {
+  list-style: none;
+  padding: 0;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.item.done label {
+  text-decoration: line-through; 
+  color: #888; 
+}
+
+.delete {
+  background-color: #ff6961; 
+}
+
+.delete:hover {
+  background-color: #e6554f; 
+}
+
+
+
+
+
